@@ -3,7 +3,7 @@ name: ideas-virales
 description: >-
   Use when the user asks for ideas, temas, hooks, or says "crea un tiktok / video /
   reel / post / short" WITHOUT an already-approved premise — including "tiktok de
-  roblox", "video de roblox", "en este pueblo", historias de misterio/reglas,
+  roblox", "video de roblox", "en este pueblo", historias de reglas creativas,
   fútbol/deportes, vida adulta/trabajo tóxico, or curiosidades/historias reales 2D.
   Always run BEFORE script skills when no approved idea exists.
 ---
@@ -92,10 +92,7 @@ Mantén la respuesta escaneable, filosa y fácil de elegir (**sin bloques JSON**
    * **Para `01_Rule_Stories`:**
      * **Título corto + Tipo de giro**
      * **Mecanismo y límite (1–2 líneas):** Regla + límite que cierra huecos + costo creciente.
-     * **3 variantes de gancho (`0–3 s` · «En este pueblo [regla / condición / misterio]»):**
-       * *Regla:* «En este pueblo…»
-       * *Consecuencia:* «En este pueblo…»
-       * *Anomalía:* «En este pueblo…»
+     * **Gancho limpio (`0–3 s` · «En este pueblo [regla abierta]» — sin contar el problema):** «En este pueblo…»
      * **Sitio donde ocurre la historia (entra después del gancho):** Dónde se despliega el conflicto y por qué ese lugar importa.
      * **Visual mudo (`0–3 s`):** Qué se entiende en 3D *blocky* sin audio.
      * **Escaladas y ruptura (`Excepto yo`):** Las 3 escenas clave en 2 líneas cortas.

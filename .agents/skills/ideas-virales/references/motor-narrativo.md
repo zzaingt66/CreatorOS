@@ -60,7 +60,7 @@ Antes de aprobar cualquier candidata de ficción, construye internamente esta fi
 
 ---
 
-## 3. Tres Variantes de Gancho por Finalista *(«En este pueblo [regla / condición / misterio]» — Sitio Después)*
+## 3. Ganchos por Finalista *(«En este pueblo [regla abierta]» — Sitio y Problema Después)*
 
 En `01_Rule_Stories`, **NO se rompe la estructura natural «En este pueblo [regla / condición]»** y **queda prohibido pegar un doble lugar al arranque** (*NO* «En este pueblo, en la panadería…» ni «En este pueblo, en la bolera…»). Primero sueltas el gancho limpio en `0–3 s`, y el **sitio concreto** donde se cumple y se cuenta la historia entra **justo después** del gancho.
 
@@ -70,7 +70,7 @@ Cada finalista entrega **3 ángulos de entrada** (máx. **13 palabras**, clarida
    * *Ejemplo:* «En este pueblo, quitar una mancha borra el día en que pasó.» *(Sitio después: la lavandería 24 horas del centro).*
 2. **Por Consecuencia (in media res):** Arranca con el precio físico que sufrió alguien tras un acto normal.
    * *Ejemplo:* «En este pueblo presté un bolígrafo y al día siguiente amaneció con canas.»
-3. **Por Anomalía / Misterio (contraste directo):** Choca una costumbre normal contra un tabú inquietante.
+3. **Por Anomalía / Contraste (directo):** Choca una rutina cotidiana contra una condición rara que despierta curiosidad inmediata.
    * *Ejemplo:* «En este pueblo nadie toca dos veces un mismo timbre.»
 
 ---

@@ -39,18 +39,18 @@ description: >-
   1. `LA REGLA` *(CORE — Obligatorio, `0:00–0:07`)* — gancho inmediato en 1.ª persona estilo *"En este pueblo / edificio / escuela..."*, frase corta y cortante con visual claro en 3D blocky.
   2. `LOS VECINOS` *(Opcional — `0:07–0:22`)* — úsalo cuando 2–3 manías visuales rápidas (1 plano cada 2–3 s) eleven el mundo o la comedia oscura; si ir directo al conflicto retiene más, omítelo o condénsalo.
   3. `EXCEPTO YO` (`0:22–0:34`) — la grieta o vulnerabilidad del protagonista.
-  4. `ROMPE LA REGLA DE NOCHE` (`0:34–0:52`) — acción prohibida + hallazgo inquietante (contraste visual día → noche).
+  4. `ESCALADA / RUPTURA` (`0:34–0:52`) — el problema completo estalla (error, traición, hack fallido o caos en cadena nacido de la propia regla).
   5. `EL GIRO` (`0:52–1:08`) — `[pausa]` de `0.4 s` + inversión demoledora de la frase del segundo 0.
 * **Extensión hablada:** `135–175 palabras` (`es`) / `125–160 palabras` (`en`).
 
 ### Paso 2B — Guion YOUTUBE LARGO (`8:30 – 10:30 min` · 1.250–1.550 palabras)
 * Aplica la **arquitectura de 4 actos + Acto 0** (`01_RULE_STORIES.md`, Sección 3):
   * **Acto 0 (`0:00–0:30`):** Arranque *in media res* en mitad del peligro + promesa de las 3 reglas.
-  * **Acto 1 (`0:30–2:30`):** Mundo + 3 reglas ordenadas de lo banal a lo perturbador + 3 personajes clave contrastantes.
+  * **Acto 1 (`0:30–2:30`):** Mundo + 3 reglas ordenadas de lo cotidiano a lo absurdo/extremo + 3 personajes clave contrastantes.
   * **Acto 2 (`2:30–5:20`):** 3 incidentes encadenados con lógica `PERO / POR LO TANTO` (mini-cliffhanger cada ~90 s).
   * **⚡ `[CORTE MID-ROLL]` (`~5:20`):** Marca explícita justo antes de abrir la puerta/expediente/revelación mayor.
   * **Acto 3 (`5:30–8:00`):** Revelación lógica del sistema oculto + clímax usando las propias reglas para sobrevivir.
-  * **Acto 4 (`8:00–9:30`):** **Doble giro** (falsa calma + detalle perturbador final que dispara teorías en comentarios).
+  * **Acto 4 (`8:00–9:30`):** **Doble remate** (resolución del conflicto + detalle final sorprendente que dispara comentarios y re-visualizaciones).
 * **Packaging CTR Obligatorio:**
   * **3 opciones de título** (≤ 60 caracteres, contraste alto, cero mentiras).
   * **Concepto de Portada (máx. 3 elementos):** Avatar en emoción extrema + señal/objeto de alto contraste + texto de 2–4 palabras que complemente (no repita) el título.

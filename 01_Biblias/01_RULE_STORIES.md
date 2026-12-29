@@ -29,20 +29,20 @@ Este proyecto utiliza estética 3D estilizada / mundos de bloques (*blocky / Rob
 
 | Golpe | Tiempo | Función exacta | Ejemplo de ejecución |
 | :--- | :--- | :--- | :--- |
-| **1. LA REGLA *(CORE — Obligatorio)*** | `0:00 – 0:07` | **El motor de retención.** Mantiene la estructura limpia **«En este pueblo [regla / condición / misterio]»** (`≤ 13 palabras`, sin doble lugar tipo *"en este pueblo, en la tienda..."*). El **sitio concreto** donde ocurre la historia entra justo después del gancho. | *"En este pueblo, quitar una mancha borra el día en que pasó."* *(y enseguida entra: «Todo ocurre en la lavandería de la esquina…»)* |
+| **1. LA REGLA *(CORE — Obligatorio)*** | `0:00 – 0:07` | **El motor de retención.** Mantiene la estructura limpia **«En este pueblo [regla abierta]»** (`≤ 13 palabras`, sin doble lugar tipo *"en este pueblo, en la tienda..."* y sin spoilear el problema en la primera frase). El **sitio concreto** entra justo después del gancho. | *"En este pueblo, todo lo que dibujas en papel cobra vida."* / *"En este pueblo puedes intercambiar de cuerpo por cinco minutos."* |
 | **2. LOS VECINOS *(Opcional — Usar cuando sume valor)*** | `0:07 – 0:22` | Muestra 2–3 personajes cotidianos con su manía concreta alrededor de la regla para darle vida y contraste al mundo (1 plano cada 2–3 s). *Omitir o acortar si frena el ritmo.* | El panadero (tapa su número con un gorro gigante), la vecina del 4B (cuenta susurrando en la ventana), el alcalde (tiene el número más alto del pueblo). |
 | **3. EXCEPTO YO** | `0:24 – 0:34` | El protagonista revela por qué no encaja (vulnerabilidad + tensión inmediata). | *"Todos tienen números entre 40 y 99… excepto yo. Esta mañana el mío amaneció en 2."* |
 | **4. ROMPE LA REGLA (DE NOCHE)** | `0:34 – 0:52` | El protagonista cruza el límite prohibido, casi siempre de noche o en un lugar vetado, buscando la verdad. | Entra al sótano del ayuntamiento a medianoche y encuentra una pizarra con las fechas en que desapareció cada vecino… |
 | **5. EL GIRO (INVERSIÓN)** | `0:52 – 1:08` | Un giro seco que **da la vuelta a la frase del segundo 0** + pausa de `0.4 s` antes del último golpe. | Descubre que el número no era cuánto tiempo te queda… era cuántas veces alguien del pueblo te había salvado la vida. Y el suyo acaba de bajar a 1. |
 
 * **Extensión hablada objetivo:** `135 – 175 palabras` (español) / `125 – 160 palabras` (inglés).
-* **Ritmo de voz:** Narrador en 1.ª persona, tono calmo tipo cuento inquietante, con **pausa explícita (`[pausa]`) antes de cada giro o frase irónica**.
+* **Ritmo de voz:** Narrador en 1.ª persona, tono ágil, cercano y expresivo (cómico, irónico o tenso según la premisa), con **pausa explícita (`[pausa]`) antes de cada giro o remate**.
 
 ---
 
 ## 3. Anatomía del Guion para YOUTUBE LARGO (`8:30 – 10:30 min` · Optimizado para Mid-Roll)
 
-Un video de 9 minutos **NO** es un TikTok estirado con relleno. Debe construirse como un **thriller en 4 actos con mini-cliffhangers cada 90 segundos**.
+Un video de 9 minutos **NO** es un TikTok estirado con relleno. Debe construirse como una **historia de 4 actos con escalada continua y mini-cliffhangers cada 90 segundos**.
 
 ### Mapa de Retención (1.250 – 1.550 palabras habladas)
 1. **ACTO 0 — GANCHO *IN MEDIA RES* (`0:00 – 0:30`):**
@@ -50,8 +50,8 @@ Un video de 9 minutos **NO** es un TikTok estirado con relleno. Debe construirse
 2. **ACTO 1 — EL ESCENARIO Y LAS 3 REGLAS (`0:30 – 2:30`):**
    * Presenta el entorno (pueblo cerrado, edificio, turno nocturno, supermercado, tren, isla, escuela) y **3 reglas ordenadas de menor a mayor rareza**:
      * *Regla 1:* Suena a manía burocrática normal.
-     * *Regla 2:* Suena inquietante pero manejable.
-     * *Regla 3:* Suena imposible o absurda (el gran misterio del video).
+     * *Regla 2:* Suena rara o incómoda, pero manejable.
+     * *Regla 3:* Suena absurda o imposible (el motor central del video).
    * Introduce 3 personajes clave con personalidad contrastante (el que obedece ciegamente, el escéptico que paga el precio, la figura de autoridad sospechosa).
 3. **ACTO 2 — ESCALADA DE INCIDENTES (`2:30 – 5:20`):**
    * **Incidente 1 (`~2:45`):** Alguien rompe la Regla 1 por accidente → consecuencia extraña y verificable.
@@ -60,7 +60,7 @@ Un video de 9 minutos **NO** es un TikTok estirado con relleno. Debe construirse
 4. **⚡ PAUSA QUIRÚRGICA DE *MID-ROLL* (`~5:20 – 5:30`):**
    * **Regla obligatoria:** El guion debe marcar exactamente `[CORTE MID-ROLL]` en el instante en que el protagonista **abre la puerta / enciende la linterna / lee el expediente prohibido**, dejando una pregunta física abierta de 10/10.
 5. **ACTO 3 — LA VERDAD OCULTA Y CLÍMAX (`5:30 – 8:00`):**
-   * Revelación lógica pero perturbadora del sistema detrás del lugar (experimento social, bucle de memoria, simulación económica, sustitución silenciosa, deuda heredada).
+   * Revelación lógica, ingeniosa o impactante detrás de la regla (paradoja, efecto dominó, letra pequeña, inversión personal o giro de escala).
    * Persecución, trampa o confrontación tensa donde el protagonista debe usar **la propia lógica de las reglas** para escapar.
 6. **ACTO 4 — DOBLE GIRO FINAL (`8:00 – 9:30`):**
    * **Giro 1 (Resolución):** El protagonista cree haber escapado o resuelto el enigma.

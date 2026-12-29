@@ -1,0 +1,9 @@
+{
+  "project": "04_Facts_2D",
+  "lang": "es",
+  "used_topics": [
+    { "id": "cirugia-cerebral-inca", "summary": "Trepanacion craneal inca (video_01 previo)", "date": "2026-12-27" },
+    { "id": "quirofano-mudo-curare", "summary": "El quirofano mudo y el curare (video_02 previo)", "date": "2026-12-27" },
+    { "id": "maraton-olimpico-1904", "summary": "Maraton olimpico de San Luis 1904 (video_03 previo)", "date": "2026-12-27" }
+  ]
+}

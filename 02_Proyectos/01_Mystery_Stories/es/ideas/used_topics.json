@@ -1,0 +1,26 @@
+{
+  "project": "01_Mystery_Stories",
+  "lang": "es",
+  "used_topics": [
+    {
+      "id": "EP01_La_Vitrina_de_Caras",
+      "date": "2026-12-28",
+      "format": "tiktok",
+      "hook": "En este pueblo puedes alquilar la cara de otro por un día.",
+      "mecanismo": "Tienda de alquiler de rostros intercambiables",
+      "limite": "Contrato con fecha de vencimiento exacta; si rebota el pago, el rostro regresa a la vitrina a las 8:00 AM",
+      "costo": "Pérdida física del rostro al vencer el alquiler",
+      "giro": "Inversión de deudor: su propia cara era un alquiler de 10 años firmado por sus padres tras un accidente"
+    },
+    {
+      "id": "EP02_La_Regla_de_la_Mirilla",
+      "date": "2026-12-29",
+      "format": "tiktok",
+      "hook": "En este pueblo, si miras por la mirilla, pierdes una habilidad al día.",
+      "mecanismo": "Mirar por la mirilla en la cabina de peaje borra una habilidad cotidiana durante 24 horas",
+      "limite": "El cobro se activa solo al bajar la guardia; usar cámara o lente activa cobro doble («Ni ojos ni lentes»)",
+      "costo": "Pérdida de habilidades básicas (leer, usar cubiertos, abrir cerrojos)",
+      "giro": "Ironía poética: intenta burlar la regla pegando el celular a la mirilla, pierde lectura y manejo del cerrojo justo cuando vuelven a tocar y suena la alerta"
+    }
+  ]
+}

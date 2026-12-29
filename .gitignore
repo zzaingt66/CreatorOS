@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Heavy rendered videos & uncompressed audio (kept locally in OneDrive)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.flac
+02_Proyectos_de_Videos/**/04_renders/
+02_Proyectos_de_Videos/**/05_final/
+03_Videos_Finales/*.mp4
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

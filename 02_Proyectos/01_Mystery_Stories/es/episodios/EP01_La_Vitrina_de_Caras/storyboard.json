@@ -1,0 +1,147 @@
+{
+  "episode_id": "EP01_La_Vitrina_de_Caras",
+  "project": "01_Mystery_Stories",
+  "format": "tiktok",
+  "lang": "es",
+  "target_duration_sec": 64,
+  "word_count": 169,
+  "age_rating": "13+",
+  "hook": "En este pueblo puedes alquilar la cara de otro por un día.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "timecode_est": "0:00-0:04",
+      "narration_line": "En este pueblo puedes alquilar la cara de otro por un día.",
+      "roblox_visual_action": "Plano medio frente a una tienda pulcra con vitrina iluminada llena de cabezas blocky ordenadas en pedestales con etiquetas de precio.",
+      "character_state": "Curioso, mirando la vitrina desde la acera.",
+      "lighting_mood": "Día brillante y limpio",
+      "sfx_cue": "Ambiente urbano suave + whoosh sutil"
+    },
+    {
+      "shot_id": "S02",
+      "timecode_est": "0:04-0:08",
+      "narration_line": "Pagas en la vitrina… y por veinticuatro horas todos creen que eres él.",
+      "roblox_visual_action": "Un cliente deja billetes en el mostrador, toma una cara sonriente del estante, se la coloca sobre la cabeza con un giro limpio y sale saludado por desconocidos.",
+      "character_state": "Seguro, sonrisa prestada impecable.",
+      "lighting_mood": "Día brillante con neón cálido en la tienda",
+      "sfx_cue": "Caja registradora ka-ching + clic suave"
+    },
+    {
+      "shot_id": "S03",
+      "timecode_est": "0:08-0:13",
+      "narration_line": "El chico más tímido alquila la cara del capitán cada viernes para colarse a fiestas.",
+      "roblox_visual_action": "Un chico con lentes y suéter encogido se coloca la cara del capitán escolar; el guardia de la entrada con cuerda roja le abre paso al instante.",
+      "character_state": "De postura encorvada a actitud confiada.",
+      "lighting_mood": "Atardecer colorido y luces de fiesta",
+      "sfx_cue": "Bajo apagado de fiesta + cuerda abriéndose"
+    },
+    {
+      "shot_id": "S04",
+      "timecode_est": "0:13-0:18",
+      "narration_line": "El panadero usa la del alcalde para saltarse la fila del banco.",
+      "roblox_visual_action": "El panadero con delantal enharinado lleva puesta la cara del alcalde; toda la fila del banco se abre haciéndole paso directo a la ventanilla.",
+      "character_state": "Satisfecho, guiño cómplice.",
+      "lighting_mood": "Interior brillante de banco",
+      "sfx_cue": "Murmullos rápidos + timbre de ventanilla"
+    },
+    {
+      "shot_id": "S05",
+      "timecode_est": "0:18-0:22",
+      "narration_line": "Todos pagan por ser alguien más… excepto yo. Jamás había entrado ahí.",
+      "roblox_visual_action": "El protagonista camina tranquilo por la acera con mochila pasando de largo frente a la tienda sin mirar adentro.",
+      "character_state": "Relajado, indiferente.",
+      "lighting_mood": "Tarde dorada suave",
+      "sfx_cue": "Pasos regulares sobre acera"
+    },
+    {
+      "shot_id": "S06",
+      "timecode_est": "0:22-0:27",
+      "narration_line": "Hasta ayer, cuando vi la vitrina y me quedé helado:",
+      "roblox_visual_action": "Se detiene en seco, retrocede dos pasos y gira la cabeza lentamente hacia el vidrio; push-in rápido hacia sus ojos.",
+      "character_state": "Shock instantáneo, pupila contraída.",
+      "lighting_mood": "Crepúsculo frío con luz blanca de vitrina",
+      "sfx_cue": "Frenazo sutil + caída grave sub-drop"
+    },
+    {
+      "shot_id": "S07",
+      "timecode_est": "0:27-0:33",
+      "narration_line": "bajo un cartel rojo de «Disponible mañana a las ocho», estaba el molde exacto de mi cara.",
+      "roblox_visual_action": "Primer plano del pedestal central: molde idéntico al rostro del protagonista detrás del vidrio bajo un cartel rojo brillante que dice DISPONIBLE MAÑANA · 8:00 AM.",
+      "character_state": "Paralizado, reflejo superpuesto en el cristal.",
+      "lighting_mood": "Contraste frío exterior vs foco blanco en el molde",
+      "sfx_cue": "Zumbido fluorescente agudo"
+    },
+    {
+      "shot_id": "S08",
+      "timecode_est": "0:33-0:37",
+      "narration_line": "El dueño me echó a empujones.",
+      "roblox_visual_action": "El dueño con delantal negro y expresión helada empuja al protagonista fuera de la puerta y baja la persiana metálica de golpe.",
+      "character_state": "Indignado y confundido.",
+      "lighting_mood": "Noche temprana con farolas amarillas",
+      "sfx_cue": "Golpe seco de persiana metálica cerrándose"
+    },
+    {
+      "shot_id": "S09",
+      "timecode_est": "0:37-0:42",
+      "narration_line": "Así que antes de que abrieran, forcé la puerta trasera para descubrir quién había vendido mi rostro.",
+      "roblox_visual_action": "Callejón trasero antes de la apertura; el protagonista fuerza el pestillo con una tarjeta y entra al depósito oscuro con una linterna encendida.",
+      "character_state": "Tenso, respiración contenida.",
+      "lighting_mood": "Azul oscuro pre-apertura + haz de linterna",
+      "sfx_cue": "Clic de cerradura + bisagra chirriando"
+    },
+    {
+      "shot_id": "S10",
+      "timecode_est": "0:42-0:47",
+      "narration_line": "Hallé una carpeta con mi nombre y un contrato de diez años firmado por mis padres tras mi accidente,",
+      "roblox_visual_action": "La linterna ilumina un archivero metálico; saca una carpeta con su nombre mostrando un contrato de diez años con dos firmas conocidas y una foto borrosa de ambulancia.",
+      "character_state": "Manos temblorosas, expresión pálida.",
+      "lighting_mood": "Oscuro con foco directo de linterna sobre el papel",
+      "sfx_cue": "Hojas pasando rápido + latido sordo"
+    },
+    {
+      "shot_id": "S11",
+      "timecode_est": "0:47-0:51",
+      "narration_line": "marcado con un sello rojo: «Pago rechazado. Devolución a las ocho.»",
+      "roblox_visual_action": "Zoom seco sobre la esquina inferior de la hoja con un sello rojo gigante: PAGO RECHAZADO — DEVOLUCIÓN: 8:00 AM.",
+      "character_state": "Ojos abiertos al máximo, inmóvil.",
+      "lighting_mood": "Luz cruda sobre la tinta roja",
+      "sfx_cue": "Golpe seco de sello + corte total de música"
+    },
+    {
+      "shot_id": "S12",
+      "timecode_est": "0:51-0:54",
+      "narration_line": "[pausa 0.4 s] Esta cara nunca fue mía.",
+      "roblox_visual_action": "Plano cerrado al protagonista dejando caer la carpeta en cámara lenta mientras una rendija de luz matutina cruza la tienda vacía.",
+      "character_state": "Desorientación absoluta, boca entreabierta.",
+      "lighting_mood": "Penumbra rota por rayo de luz fría",
+      "sfx_cue": "Silencio de 0.4 s + zumbido grave mínimo"
+    },
+    {
+      "shot_id": "S13",
+      "timecode_est": "0:54-0:58",
+      "narration_line": "Miré el reloj de la tienda: siete cincuenta y nueve…",
+      "roblox_visual_action": "Corte brusco al reloj digital rojo sobre el mostrador cambiando de 07:58 a 07:59 frente a los pedestales vacíos.",
+      "character_state": "Angustia creciente, mirada fija al reloj.",
+      "lighting_mood": "Luz fría matutina entrando por la puerta",
+      "sfx_cue": "Tictac metálico amplificado + pitido de cambio de minuto"
+    },
+    {
+      "shot_id": "S14",
+      "timecode_est": "0:58-1:02",
+      "narration_line": "y detrás de mis orejas,",
+      "roblox_visual_action": "Primer plano lateral a su cabeza blocky: su mano derecha temblorosa sube hacia detrás de la oreja.",
+      "character_state": "Pánico contenido.",
+      "lighting_mood": "Contraluz crudo de las 8 AM",
+      "sfx_cue": "Respiración corta + crujido plástico mínimo"
+    },
+    {
+      "shot_id": "S15",
+      "timecode_est": "1:02-1:04",
+      "narration_line": "los bordes empezaron a despegarse.",
+      "roblox_visual_action": "Plano cerrado frontal: una costura fina y limpia a los lados de su rostro blocky se separa dos milímetros mostrando una superficie completamente lisa sin rasgos debajo; corte inmediato a negro.",
+      "character_state": "Expresión congelada mientras los bordes ceden.",
+      "lighting_mood": "Luz blanca dura seguida de corte seco a negro",
+      "sfx_cue": "Sonido limpio de sello plástico despegándose + campanada de las 8:00"
+    }
+  ]
+}

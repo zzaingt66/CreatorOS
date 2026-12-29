@@ -1,0 +1,138 @@
+{
+  "episode_id": "EP02_La_Regla_de_la_Mirilla",
+  "project": "01_Mystery_Stories",
+  "format": "tiktok",
+  "lang": "es",
+  "target_duration_sec": 62,
+  "word_count": 160,
+  "age_rating": "13+",
+  "hook": "En este pueblo, si miras por la mirilla, pierdes una habilidad al día.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "timecode_est": "0:00-0:05",
+      "narration_line": "En este pueblo, si miras por la mirilla, pierdes una habilidad al día.",
+      "roblox_visual_action": "Primer plano de una puerta metálica con mirilla brillante; un personaje acerca el ojo al agujero y en el instante siguiente deja caer sus llaves mirando sus propias manos confundido.",
+      "character_state": "Curioso pasando a desorientado.",
+      "lighting_mood": "Luz fría de interior",
+      "sfx_cue": "Clic metálico + zumbido breve"
+    },
+    {
+      "shot_id": "S02",
+      "timecode_est": "0:05-0:11",
+      "narration_line": "Por eso, en la cabina de peaje de la entrada, todos abren la puerta trasera a ciegas cuando tocan tres veces.",
+      "roblox_visual_action": "Plano general de la cabina de peaje en la niebla; suenan tres golpes en la puerta trasera y el guardia abre mirando deliberadamente hacia la pared contraria.",
+      "character_state": "Rutinario, vista apartada.",
+      "lighting_mood": "Niebla azulada con foco amarillo en cabina",
+      "sfx_cue": "Tres golpes secos en metal + puerta abriéndose"
+    },
+    {
+      "shot_id": "S03",
+      "timecode_est": "0:11-0:17",
+      "narration_line": "El guardia anterior miró una vez… y al sentarse a comer olvidó cómo usar una cuchara y leer el reloj.",
+      "roblox_visual_action": "Flashback en la cabina: el guardia anterior se sienta con su tazón, gira la cuchara al revés intentando comer y mira el reloj digital viendo números deformados.",
+      "character_state": "Perplejo, gesto absurdo e inquietante.",
+      "lighting_mood": "Luz fluorescente pálida",
+      "sfx_cue": "Cuchara golpeando tazón + distorsión sutil"
+    },
+    {
+      "shot_id": "S04",
+      "timecode_est": "0:17-0:22",
+      "narration_line": "En el manual subrayó: «Ni ojos ni lentes».",
+      "roblox_visual_action": "Plano detalle del manual abierto sobre el escritorio con la frase subrayada en rojo NI OJOS NI LENTES junto a unas gafas rotas en la esquina.",
+      "character_state": "Plano inserto sin personaje.",
+      "lighting_mood": "Foco directo de lámpara de escritorio",
+      "sfx_cue": "Papel crujiendo + nota grave"
+    },
+    {
+      "shot_id": "S05",
+      "timecode_est": "0:22-0:26",
+      "narration_line": "Yo llevaba meses abriendo sin mirar.",
+      "roblox_visual_action": "El protagonista abre la puerta trasera sin voltear y recibe con naturalidad un vaso de café caliente del repartidor.",
+      "character_state": "Relajado, confiado.",
+      "lighting_mood": "Luz cálida dentro de cabina",
+      "sfx_cue": "Tres golpes rápidos + vaso sobre mesa"
+    },
+    {
+      "shot_id": "S06",
+      "timecode_est": "0:26-0:30",
+      "narration_line": "Hasta anoche, a las tres, cuando tocaron tres veces llamándome con mi propia voz.",
+      "roblox_visual_action": "Reloj digital marca 03:00; suenan tres golpes lentos y ondas sutiles vibran desde la puerta mientras la mano del protagonista se congela cerca del picaporte.",
+      "character_state": "Congelado, ojos abiertos.",
+      "lighting_mood": "Noche densa con luz verdosa de monitor",
+      "sfx_cue": "Tres golpes huecos + eco ahogado de voz"
+    },
+    {
+      "shot_id": "S07",
+      "timecode_est": "0:30-0:36",
+      "narration_line": "Creí burlar la regla: sin acercar mis ojos, pegué la cámara del celular a la mirilla.",
+      "roblox_visual_action": "El protagonista retrocede un paso, estira el brazo sin acercar la cara y apoya la cámara trasera del celular contra el lente de la mirilla.",
+      "character_state": "Astuto, sonrisa nerviosa.",
+      "lighting_mood": "Contraste oscuro + brillo de pantalla",
+      "sfx_cue": "Clic de cámara encendiéndose"
+    },
+    {
+      "shot_id": "S08",
+      "timecode_est": "0:36-0:40",
+      "narration_line": "No había nadie afuera.",
+      "roblox_visual_action": "Plano detalle de la pantalla del celular mostrando vista ojo de pez de la mirilla: solo asfalto mojado y niebla vacía bajo una farola.",
+      "character_state": "Alivio inmediato.",
+      "lighting_mood": "Luz fría de pantalla",
+      "sfx_cue": "Viento lejano en la niebla"
+    },
+    {
+      "shot_id": "S09",
+      "timecode_est": "0:40-0:42",
+      "narration_line": "Solté una risa aliviada y me senté a descansar.",
+      "roblox_visual_action": "Guarda el celular, exhala sonriendo y se deja caer en la silla giratoria detrás del escritorio.",
+      "character_state": "Relajado, bajando la guardia.",
+      "lighting_mood": "Luz normal de cabina",
+      "sfx_cue": "Silla chirriando + suspiro"
+    },
+    {
+      "shot_id": "S10",
+      "timecode_est": "0:42-0:46",
+      "narration_line": "En cuanto bajé la guardia, la pantalla de emergencia parpadeó en rojo.",
+      "roblox_visual_action": "Al apoyar la espalda en la silla, el monitor principal salta de verde a rojo intermitente bañando toda la cabina en destellos rojos.",
+      "character_state": "Sobresalto brusco.",
+      "lighting_mood": "Destellos rojos intensos",
+      "sfx_cue": "Alarma corta + corte total de música"
+    },
+    {
+      "shot_id": "S11",
+      "timecode_est": "0:46-0:51",
+      "narration_line": "[pausa 0.4 s] La cámara contaba como lente y cobró doble: olvidé cómo leer…",
+      "roblox_visual_action": "Zoom al monitor rojo: las letras de la alerta se distorsionan en garabatos ilegibles mientras el protagonista parpadea frenético intentando entenderlos.",
+      "character_state": "Pánico creciente.",
+      "lighting_mood": "Luz roja directa sobre el rostro",
+      "sfx_cue": "Silencio de 0.4 s + pitido rítmico lento"
+    },
+    {
+      "shot_id": "S12",
+      "timecode_est": "0:51-0:55",
+      "narration_line": "y cómo abrir el cerrojo desde adentro.",
+      "roblox_visual_action": "Corre hacia la puerta trasera y tantea torpemente un cerrojo simple sin lograr comprender cómo girarlo.",
+      "character_state": "Desesperación contenida.",
+      "lighting_mood": "Rojo intermitente con sombras largas",
+      "sfx_cue": "Metal traqueteando sin abrir"
+    },
+    {
+      "shot_id": "S13",
+      "timecode_est": "0:55-0:59",
+      "narration_line": "Afuera volvieron a tocar tres veces, más lento,",
+      "roblox_visual_action": "Plano cerrado a la puerta metálica vibrando con cada golpe lento mientras el círculo brillante de la mirilla se oscurece bloqueado desde afuera.",
+      "character_state": "Inmóvil frente a la puerta.",
+      "lighting_mood": "Penumbra roja",
+      "sfx_cue": "Tres golpes lentos y profundos"
+    },
+    {
+      "shot_id": "S14",
+      "timecode_est": "0:59-1:02",
+      "narration_line": "frente a una alerta roja que ya no sé leer.",
+      "roblox_visual_action": "Plano posterior del protagonista atrapado frente al monitor lleno de símbolos rojos ilegibles; corte seco a negro.",
+      "character_state": "Atrapado mirando los símbolos.",
+      "lighting_mood": "Destello rojo seguido de corte seco a negro",
+      "sfx_cue": "Último golpe + corte seco"
+    }
+  ]
+}

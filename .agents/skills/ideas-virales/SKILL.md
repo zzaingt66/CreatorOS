@@ -16,8 +16,8 @@ description: >-
 
 ## Reglas Críticas de Enrutamiento (Leer ANTES de Idear)
 
-1. **En `CreatorOS`, «Roblox» = `01_Mystery_Stories` (SIEMPRE):**
-   * Si el usuario escribe *"tiktok de roblox"*, *"video de roblox"*, *"en este pueblo"*, *"historia de reglas"* o *"misterio"*, el proyecto es **SIEMPRE `02_Proyectos/01_Mystery_Stories`** (ficción original 13+ en estética 3D *blocky / Roblox*).
+1. **En `CreatorOS`, «Roblox» = `01_Rule_Stories` (SIEMPRE):**
+   * Si el usuario escribe *"tiktok de roblox"*, *"video de roblox"*, *"en este pueblo"* o *"historia de reglas"*, el proyecto es **SIEMPRE `02_Proyectos/01_Rule_Stories`** (ficción original 13+ en estética 3D *blocky / Roblox* — historias creativas, intrigantes, divertidas, bizarras o tensas).
    * **PROHIBIDO** proponer contenido del videojuego Roblox (*Brookhaven, Blox Fruits, obby, códigos, Robux, hackers, top juegos*) y **PROHIBIDO** preguntar si quiere gameplay.
    * **PROHIBIDO meter jerga gamer en la trama:** Roblox es únicamente el estilo visual 3D. Cero *"servidor"*, *"mapa"*, *"avatar"*, *"spawn"*, *"emotes"*, *"chat"* o *"cuenta"* dentro de ideas o ganchos.
 2. **Prompt corto sin premisa (`"Crea un tiktok de roblox"`):**
@@ -32,7 +32,7 @@ description: >-
 ### Paso 1 — Contexto, Memoria y Rendimiento Real
 1. Lee **`01_Biblias/00_CORE_HOOKS.md`** (`LLM_CLICHE_BLACKLIST`, *Zero AI Tells* y regla de gancho).
 2. Lee la **Biblia del proyecto detectado**:
-   * **Roblox / Misterio & Reglas 13+** → `01_Biblias/01_MYSTERY_STORIES.md` **y obligatoriamente `01_Biblias/01B_TASTE_BIBLE_MYSTERY.md`** (ADN creativo y preferencias vivas del dueño)
+   * **Roblox / Historias de Reglas 13+** → `01_Biblias/01_RULE_STORIES.md` **y obligatoriamente `01_Biblias/01B_TASTE_BIBLE.md`** (ADN creativo y preferencias vivas del dueño)
    * **Fútbol / Deportes FB+IG** → `01_Biblias/02_SPORTS_FEED.md`
    * **Vida Adulta / Trabajo Tóxico / Límites FB+IG** → `01_Biblias/03_LIFE_FEED.md`
    * **Curiosidades / Historias Reales 2D** → `01_Biblias/04_FACTS_2D.md`
@@ -43,17 +43,17 @@ description: >-
 ### Paso 2 — Semillas Externas + Minería (Romper el Promedio del Modelo)
 * **OBLIGATORIO ejecutar el generador de semillas antes de idear:**
   ```powershell
-  python .agents/skills/ideas-virales/scripts/semillas.py --proyecto <mystery|facts|sports|life> --n 12
+  python .agents/skills/ideas-virales/scripts/semillas.py --proyecto <reglas|facts|sports|life> --n 12
   ```
 * Usa esas semillas como puntos de partida obligatorios para expandir internamente **30 candidatas reales** fuera de tu promedio por defecto:
-  * **Mezcla obligatoria en las 30 candidatas (`01_Mystery_Stories`):**
+  * **Mezcla obligatoria en las 30 candidatas (`01_Rule_Stories`):**
     * **~20–22 candidatas 100% originales puras** (reglas de mundo abiertas + colisión con una segunda idea/complicación).
     * **~8–10 candidatas basadas en chispa externa llevada al extremo:** hechos o fenómenos reales (placebo, neurología, sesgos), libros/cuentos clásicos (Borges, Cortázar, Kafka, Saramago, Ted Chiang), noticias históricas insólitas o experimentos mentales — siempre transformadas en una regla abierta *«En este pueblo…»* totalmente irreconocible y ejecutable en 3D *blocky*.
 * **Si el proyecto es de hechos reales (`04_Facts_2D` o datos/Reels de `02_Sports_Feed`):**
   * **OBLIGATORIO usar `search_web`** guiado por las semillas de `región × dominio × lente` para reunir hechos 100% documentados con su **Ficha de Evidencia** (`references/motor-narrativo.md`, Sección 4). Sin fuente verificable, se descarta.
 
 ### Paso 3 — Construcción «Regla Creativa → Problema Orgánico» (Sin Conspiraciones Forzadas)
-Para cada candidata de ficción (`01_Mystery_Stories`) construye internamente la **Ficha de Mecanismo** (`references/motor-narrativo.md`, Sección 1):
+Para cada candidata de ficción (`01_Rule_Stories`) construye internamente la **Ficha de Mecanismo** (`references/motor-narrativo.md`, Sección 1):
 1. `Regla` *(creativa, bizarra o hiper-relatable; puede ser pura y dejar que el problema nazca después al desarrollarla)*
 2. `Límite / Detonador` *(qué dispara el caos o cierra salidas obvias)*
 3. `Costo o efecto creciente`
@@ -78,7 +78,7 @@ Toda candidata que falle **una sola prueba** se rechaza (o se rehace su mecanism
 * **Ponderación obligatoria en el Top 7:** **Pondera SIEMPRE más las ideas 100% originales** (mínimo **4–5 originales puras** en el Top 7). Las ideas basadas en libro, hecho real, noticia o experimento mental ocupan como máximo **2–3 plazas** y solo entran si su salto al extremo supera el estándar de originalidad.
 
 **Solo ahora redacta los ganchos:**
-* **Regla de firma obligatoria en `01_Mystery_Stories`:**
+* **Regla de firma obligatoria en `01_Rule_Stories`:**
   1. Mantén limpia la estructura **«En este pueblo [regla de mundo abierta]»** (`≤ 13 palabras`, claridad primero) y **PROHIBIDO pegar un doble lugar al inicio** (*NO* escribir *"En este pueblo, en la panadería…"*).
   2. **NO cuentes el problema ni el castigo dentro de la regla inicial:** abre con una premisa de mundo intrigante y abierta (*«En este pueblo puedes intercambiar de cuerpo por cinco minutos»*, *«En este pueblo, todo lo que dibujas en papel cobra vida»*) para que nadie adivine la trama en el segundo 1.
   3. El **sitio concreto** y el **problema completo** (mezclando la regla con una segunda idea/complicación real) se despliegan **después del gancho**.
@@ -89,7 +89,7 @@ Mantén la respuesta escaneable, filosa y fácil de elegir (**sin bloques JSON**
 
 1. **Resumen del filtro (1–2 líneas máximo):** Semillas ejecutadas y cuántas candidatas cayeron en las pruebas binarias (citando los fallos principales, ej. hueco de escape, mudo o giro repetido).
 2. **El TOP 7 ganador** (numerado del **1 al 7**):
-   * **Para `01_Mystery_Stories`:**
+   * **Para `01_Rule_Stories`:**
      * **Título corto + Tipo de giro**
      * **Mecanismo y límite (1–2 líneas):** Regla + límite que cierra huecos + costo creciente.
      * **3 variantes de gancho (`0–3 s` · «En este pueblo [regla / condición / misterio]»):**
@@ -106,4 +106,4 @@ Mantén la respuesta escaneable, filosa y fácil de elegir (**sin bloques JSON**
      * **Premisa y evidencia:** 2 frases concretas *(con fuente verificada obligatoria si son hechos reales)*.
      * **Remate / Giro:** Cómo cierra el bucle.
 3. **Cierre en 1 línea:** Pregunta qué número(s) del **1 al 7** (y qué variante de gancho) quiere desarrollar a guion completo.
-4. **Fase 2 (tras elección del usuario):** Activa la skill especialista (`guion-roblox-misterio`, `posts-facebook-ig` o `guion-curiosidades-2d`), genera guion/TTS/storyboard y registra en `used_topics.json` el **mecanismo, costo y giro** para bloquear duplicados estructurales.
+4. **Fase 2 (tras elección del usuario):** Activa la skill especialista (`guion-roblox-historias`, `posts-facebook-ig` o `guion-curiosidades-2d`), genera guion/TTS/storyboard y registra en `used_topics.json` el **mecanismo, costo y giro** para bloquear duplicados estructurales.

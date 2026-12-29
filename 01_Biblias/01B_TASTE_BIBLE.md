@@ -1,7 +1,7 @@
-# 01B — TASTE BIBLE: ADN Creativo y Preferencias del Dueño (`01_Mystery_Stories`)
+# 01B — TASTE BIBLE: ADN Creativo y Preferencias del Dueño (`01_Rule_Stories`)
 
 > **Documento vivo.** Se actualiza cada vez que el dueño aprueba o descarta ideas.
-> **Regla de lectura obligatoria:** Leer SIEMPRE junto a `01_MYSTERY_STORIES.md` antes de idear o guionar para `01_Mystery_Stories`.
+> **Regla de lectura obligatoria:** Leer SIEMPRE junto a `01_RULE_STORIES.md` antes de idear o guionar para `01_Rule_Stories`.
 
 ---
 

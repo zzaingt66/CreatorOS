@@ -5,11 +5,11 @@
 
 ---
 
-## 1. Ficha de Mecanismo (Ficción `01_Mystery_Stories` y Escenas `03_Life_Feed`)
+## 1. Ficha de Mecanismo (Ficción `01_Rule_Stories` y Escenas `03_Life_Feed`)
 
 Antes de aprobar cualquier candidata de ficción, construye internamente esta ficha de 8 piezas. **En el gancho NO se cuenta el problema:** primero planteas una **regla de mundo abierta**, y el problema completo nace **después** al mezclarla con una segunda idea o complicación real. **Si falta el `Límite` o la `Pista sembrada`, la idea está incompleta y NO pasa.**
 
-### Cuota de Fuentes y Ponderación en las 30 Candidatas (`01_Mystery_Stories`)
+### Cuota de Fuentes y Ponderación en las 30 Candidatas (`01_Rule_Stories`)
 * **~20–22 originales puras (prioridad alta):** reglas de mundo inventadas desde cero + colisión con una segunda idea.
 * **~8–10 chispas externas llevadas al extremo:** libros/cuentos, hechos o fenómenos reales (placebo, mano ajena, sesgos), noticias insólitas o experimentos mentales (malvavisco, año bisiesto) traducidos a una regla abierta *«En este pueblo…»* con problema completo.
 * **Regla de peso en el Top 7:** Al elegir las 7 finalistas, **pondera más las ideas originales** (mínimo 4–5 originales puras; máximo 2–3 de chispa externa, solo si brillan al máximo nivel).
@@ -62,7 +62,7 @@ Antes de aprobar cualquier candidata de ficción, construye internamente esta fi
 
 ## 3. Tres Variantes de Gancho por Finalista *(«En este pueblo [regla / condición / misterio]» — Sitio Después)*
 
-En `01_Mystery_Stories`, **NO se rompe la estructura natural «En este pueblo [regla / condición / misterio]»** y **queda prohibido pegar un doble lugar al arranque** (*NO* «En este pueblo, en la panadería…» ni «En este pueblo, en la bolera…»). Primero sueltas el gancho limpio en `0–3 s`, y el **sitio concreto** donde se cumple y se cuenta la historia entra **justo después** del gancho.
+En `01_Rule_Stories`, **NO se rompe la estructura natural «En este pueblo [regla / condición]»** y **queda prohibido pegar un doble lugar al arranque** (*NO* «En este pueblo, en la panadería…» ni «En este pueblo, en la bolera…»). Primero sueltas el gancho limpio en `0–3 s`, y el **sitio concreto** donde se cumple y se cuenta la historia entra **justo después** del gancho.
 
 Cada finalista entrega **3 ángulos de entrada** (máx. **13 palabras**, claridad primero, cero jerga gamer, cero *AI Tells*):
 

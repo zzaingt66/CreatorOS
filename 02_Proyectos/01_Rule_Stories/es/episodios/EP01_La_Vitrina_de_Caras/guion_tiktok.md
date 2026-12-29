@@ -1,10 +1,10 @@
-# EP01 — La Vitrina de Caras (`01_Mystery_Stories` · ES · TikTok)
+# EP01 — La Vitrina de Caras (`01_Rule_Stories` · ES · TikTok)
 
 > **Formato:** TikTok Autocontenido (`58–66 s`)  
 > **Audiencia:** 13+ (Suspenso psicológico / Misterio urbano · Cero COPPA · Cero gore)  
 > **Extensión hablada:** 169 palabras  
 > **Ángulo:** Alquimia de cliché · Identidad  
-> **Archivos relacionados:** [tts_es.txt](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Mystery_Stories/es/episodios/EP01_La_Vitrina_de_Caras/tts_es.txt) · [storyboard.json](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Mystery_Stories/es/episodios/EP01_La_Vitrina_de_Caras/storyboard.json)
+> **Archivos relacionados:** [tts_es.txt](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Rule_Stories/es/episodios/EP01_La_Vitrina_de_Caras/tts_es.txt) · [storyboard.json](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Rule_Stories/es/episodios/EP01_La_Vitrina_de_Caras/storyboard.json)
 
 ---
 

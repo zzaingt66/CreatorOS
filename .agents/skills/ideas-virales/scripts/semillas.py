@@ -6,7 +6,7 @@ Inyecta entropía externa antes de idear para evitar que el modelo colapse
 en las mismas premisas, escenarios o giros típicos de IA.
 
 Uso:
-    python scripts/semillas.py --proyecto mystery --n 12
+    python scripts/semillas.py --proyecto reglas --n 12
     python scripts/semillas.py --proyecto facts --n 12
     python scripts/semillas.py --proyecto sports --n 10
     python scripts/semillas.py --proyecto life --n 10
@@ -22,7 +22,7 @@ from typing import Dict, List
 
 
 POOLS: Dict[str, Dict[str, List[str]]] = {
-    "mystery": {
+    "reglas": {
         "lugar": [
             "una lavandería 24 horas",
             "un edificio de alquiler barato",
@@ -232,8 +232,8 @@ def main() -> int:
     parser.add_argument(
         "--proyecto",
         choices=sorted(POOLS.keys()),
-        default="mystery",
-        help="Proyecto destino (default: mystery).",
+        default="reglas",
+        help="Proyecto destino (default: reglas).",
     )
     parser.add_argument(
         "--n",

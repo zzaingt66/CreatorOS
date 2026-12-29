@@ -1,22 +1,22 @@
-# 01 — MYSTERY STORIES: Biblia de Guion y Estructura (Ficción de Reglas y Misterio 13+)
+# 01 — RULE STORIES: Biblia de Guion y Estructura (Historias Creativas de Reglas 13+)
 
-> **Proyecto:** `02_Proyectos/01_Mystery_Stories/` (`es/` y `en/`)
-> **Palabras Gatillo:** `Roblox`, `TikTok de Roblox`, `video de Roblox`, `en este pueblo`, `historia de reglas`, `misterio 13+`
+> **Proyecto:** `02_Proyectos/01_Rule_Stories/` (`es/` y `en/`)
+> **Palabras Gatillo:** `Roblox`, `TikTok de Roblox`, `video de Roblox`, `en este pueblo`, `historia de reglas`, `reglas`
 > **Plataformas:** TikTok (`50 – 75 s`, autocontenido) + YouTube Largo (`8:30 – 10:30 min`)
-> **Skills:** `ideas-virales` (ideación `30 → 7` modo Roblox) → `guion-roblox-misterio` (guion + storyboard Roblox 3D + portadas)
-> **Prerrequisito:** Cumple íntegramente `01_Biblias/00_CORE_HOOKS.md` y **`01_Biblias/01B_TASTE_BIBLE_MYSTERY.md`** (preferencias creativas vivas del dueño: reglas creativas/bizarras con escalada orgánica y cero conspiraciones forzadas).
+> **Skills:** `ideas-virales` (ideación `30 → 7` modo Roblox) → `guion-roblox-historias` (guion + storyboard Roblox 3D + portadas)
+> **Prerrequisito:** Cumple íntegramente `01_Biblias/00_CORE_HOOKS.md` y **`01_Biblias/01B_TASTE_BIBLE.md`** (preferencias creativas vivas del dueño: reglas abiertas, premisas virales/divertidas/intrigantes, escalada orgánica y cero conspiraciones forzadas).
 
 ---
 
 ## 1. Posicionamiento y Blindaje Anti-COPPA (CRÍTICO PARA RPM)
 
-Este proyecto utiliza estética 3D estilizada / mundos de bloques (*blocky / Roblox*), pero **NO es contenido infantil ("Made for Kids")** y **NO es contenido de gameplay/tutoriales del videojuego Roblox** (prohibido proponer *Brookhaven, Blox Fruits, obby, códigos, Robux* o *Top juegos de Roblox*). Toda mención a *"Roblox"* en `CreatorOS` apunta a **historias originales de ficción 13+ estilo «En este pueblo…» / reglas imposibles** con narrativa en 1.ª persona.
-* **Regla de inmersión (Cero jerga gamer en la trama):** Roblox es **únicamente el estilo visual 3D**. Nunca escribas en la historia palabras como *"en este servidor"*, *"en este mapa"*, *"tu avatar"*, *"spawn"*, *"emotes"*, *"chat"* o *"borrar tu cuenta"*. Los personajes viven en un **mundo real con reglas imposibles** (*pueblo, edificio, escuela, turno nocturno, casa*).
-* **Audiencia objetivo:** **13 a 28 años** (suspenso psicológico, misterio urbano, *creepypasta* limpio, reglas imposibles, thrillers cotidianos).
-* **Por qué es obligatorio mantenerse 13+:** El contenido `Made for Kids` desploma el RPM a `$0.10–$0.80` y apaga comentarios/encuestas. El misterio psicológico 13+ mantiene el atractivo visual instantáneo con RPM de `$1.50–$4.50+` (en inglés) y comentarios explosivos llenos de teorías.
+Este proyecto utiliza estética 3D estilizada / mundos de bloques (*blocky / Roblox*), pero **NO es contenido infantil ("Made for Kids")** y **NO es contenido de gameplay/tutoriales del videojuego Roblox** (prohibido proponer *Brookhaven, Blox Fruits, obby, códigos, Robux* o *Top juegos de Roblox*). Toda mención a *"Roblox"* en `CreatorOS` apunta a **historias originales de ficción 13+ estilo «En este pueblo…»** con narrativa en 1.ª persona.
+* **Regla de inmersión (Cero jerga gamer en la trama):** Roblox es **únicamente el estilo visual 3D**. Nunca escribas en la historia palabras como *"en este servidor"*, *"en este mapa"*, *"tu avatar"*, *"spawn"*, *"emotes"*, *"chat"* o *"borrar tu cuenta"*. Los personajes viven en un **mundo real con reglas fascinantes o absurdas** (*pueblo, edificio, escuela, cafetería, calle, casa*).
+* **Audiencia objetivo:** **13 a 28 años** (historias creativas, intrigantes, divertidas, bizarras o tensas — cualquier género que enganche en el segundo 1).
+* **Por qué es obligatorio mantenerse 13+:** El contenido `Made for Kids` desploma el RPM a `$0.10–$0.80` y apaga comentarios/encuestas. Una narrativa inteligente, ingeniosa y entretenida para 13+ mantiene el atractivo visual instantáneo con RPM de `$1.50–$4.50+` (en inglés) y comentarios explosivos.
 * **Reglas de tono para NO caer en COPPA ni en desmonetización por violencia gráfica:**
-  * **SÍ:** Tensión psicológica, paranoia, reglas inexplicables, giros de identidad, desapariciones misteriosas, humor seco o ironía oscura, conspiraciones de pueblo/edificio/trabajo nocturno.
-  * **NO:** Voces chillonas infantiles, moralejas de guardería, "broma tonta de slime", ni sangre/gore explícito o autolesiones (que activan icono amarillo en YouTube). El terror aquí es **mental y atmosférico**, nunca gráfico.
+  * **SÍ:** Premisas virales e intrigantes, caos cómico en cadena, reglas con letra pequeña inesperada, humor seco o ironía, dilemas morales, giros de identidad y tensión limpia cuando la propia regla lo pida.
+  * **NO:** Voces chillonas infantiles, moralejas de guardería, "broma tonta de slime", conspiraciones forzadas ni sangre/gore explícito.
 
 ---
 

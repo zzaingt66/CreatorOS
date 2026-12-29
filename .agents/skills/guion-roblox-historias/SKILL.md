@@ -1,16 +1,16 @@
 ---
-name: guion-roblox-misterio
+name: guion-roblox-historias
 description: >-
   Use when writing scripts, voiceover TTS, storyboards, titles, or thumbnails for
-  01_Mystery_Stories: Roblox 3D blocky stories ("en este pueblo...", "tiktok de
-  roblox", "video de roblox", historias de reglas imposibles, misterio 13+,
-  suspenso) for TikTok (50-75s) or YouTube Long (8:30-10:30 min). Do NOT use for
-  generic Roblox gaming, gameplay, or Robux tips.
+  01_Rule_Stories: Roblox 3D blocky stories ("en este pueblo...", "tiktok de
+  roblox", "video de roblox", historias de reglas creativas, divertidas,
+  intrigantes, bizarras o tensas 13+) for TikTok (50-75s) or YouTube Long
+  (8:30-10:30 min). Do NOT use for generic Roblox gaming, gameplay, or Robux tips.
 ---
 
-# Guion Roblox Misterio — Ficción de Reglas 13+ (TikTok + YouTube Largo)
+# Guion Roblox Historias — Ficción de Reglas 13+ (TikTok + YouTube Largo)
 
-> **Modo obligatorio (`AGENTS.md`):** Actúa como guionista de thriller psicológico + director de retención para videos de historias 3D estética Roblox. Cada 5 segundos en TikTok (y cada 90 segundos en YouTube) debe escalar la tensión o voltear una expectativa. Cero relleno, cero infantilismo COPPA, cero finales flojos.
+> **Modo obligatorio (`AGENTS.md`):** Actúa como guionista viral + director de retención para videos de historias 3D estética Roblox. Cada 5 segundos en TikTok (y cada 90 segundos en YouTube) debe escalar la historia, el caos o la expectativa con una premisa que dé gusto escuchar. Cero relleno, cero infantilismo COPPA, cero finales flojos.
 
 ---
 
@@ -25,7 +25,7 @@ description: >-
 ## Protocolo de Ejecución
 
 ### Paso 1 — Lectura Obligatoria y Blindaje Anti-COPPA
-1. Lee `01_Biblias/00_CORE_HOOKS.md`, `01_Biblias/01_MYSTERY_STORIES.md` y **`01_Biblias/01B_TASTE_BIBLE_MYSTERY.md`** (preferencias vivas del dueño).
+1. Lee `01_Biblias/00_CORE_HOOKS.md`, `01_Biblias/01_RULE_STORIES.md` y **`01_Biblias/01B_TASTE_BIBLE.md`** (preferencias vivas del dueño).
 2. Valida antes de escribir una sola línea:
    * ¿Es una **historia de ficción original en estética Roblox 3D** (NO gameplay ni consejos del juego Roblox) y **100% libre de jerga gamer en la narración** (prohibido decir *"servidor"*, *"mapa"*, *"avatar"*, *"spawn"*, *"emote"*, *"chat"* o *"cuenta"* en la voz en off; la historia se narra como un mundo real: *"En este pueblo…"* )?
    * ¿El gancho respeta **«En este pueblo [regla abierta]»** (`≤ 13 palabras`, sin doble lugar tipo *"en este pueblo, en la tienda..."* y sin spoilear el problema/castigo en la primera frase cuando sea regla abierta)?
@@ -35,7 +35,7 @@ description: >-
 
 ### Paso 2A — Guion TIKTOK DE ROBLOX (`50 – 75 segundos` · Autocontenido)
 * **Prohibido** dejar la historia incompleta para mandar tráfico a YouTube.
-* Aplica la **estructura modular de 5 golpes** (`01_MYSTERY_STORIES.md`, Sección 2):
+* Aplica la **estructura modular de 5 golpes** (`01_RULE_STORIES.md`, Sección 2):
   1. `LA REGLA` *(CORE — Obligatorio, `0:00–0:07`)* — gancho inmediato en 1.ª persona estilo *"En este pueblo / edificio / escuela..."*, frase corta y cortante con visual claro en 3D blocky.
   2. `LOS VECINOS` *(Opcional — `0:07–0:22`)* — úsalo cuando 2–3 manías visuales rápidas (1 plano cada 2–3 s) eleven el mundo o la comedia oscura; si ir directo al conflicto retiene más, omítelo o condénsalo.
   3. `EXCEPTO YO` (`0:22–0:34`) — la grieta o vulnerabilidad del protagonista.
@@ -44,7 +44,7 @@ description: >-
 * **Extensión hablada:** `135–175 palabras` (`es`) / `125–160 palabras` (`en`).
 
 ### Paso 2B — Guion YOUTUBE LARGO (`8:30 – 10:30 min` · 1.250–1.550 palabras)
-* Aplica la **arquitectura de 4 actos + Acto 0** (`01_MYSTERY_STORIES.md`, Sección 3):
+* Aplica la **arquitectura de 4 actos + Acto 0** (`01_RULE_STORIES.md`, Sección 3):
   * **Acto 0 (`0:00–0:30`):** Arranque *in media res* en mitad del peligro + promesa de las 3 reglas.
   * **Acto 1 (`0:30–2:30`):** Mundo + 3 reglas ordenadas de lo banal a lo perturbador + 3 personajes clave contrastantes.
   * **Acto 2 (`2:30–5:20`):** 3 incidentes encadenados con lógica `PERO / POR LO TANTO` (mini-cliffhanger cada ~90 s).
@@ -66,7 +66,7 @@ Entrega planos numerados (`S01`, `S02`...) pensados para ejecución ágil en est
 * `shot_id`, `timecode_est`, `narration_line`, `roblox_visual_action` (escenario, props legibles y acción física simple del avatar), `character_state` (expresión facial/postura), `lighting_mood` (día brillante / atardecer / noche tensa) y `sfx_cue` (golpe, puerta, reloj, pasos, silencio).
 
 ### Paso 5 — Registro en Memoria
-Al finalizar el guion aprobado, registra el tema en `02_Proyectos/01_Mystery_Stories/<es|en>/ideas/used_topics.json` guardando **`mecanismo`, `limite`, `costo` y `giro`** (no solo el título) para evitar repeticiones estructurales futuras, y agrega la fila pendiente en `.agents/skills/ideas-virales/references/pruebas.md`.
+Al finalizar el guion aprobado, registra el tema en `02_Proyectos/01_Rule_Stories/<es|en>/ideas/used_topics.json` guardando **`mecanismo`, `limite`, `costo` y `giro`** (no solo el título) para evitar repeticiones estructurales futuras, y agrega la fila pendiente en `.agents/skills/ideas-virales/references/pruebas.md`.
 
 ---
 

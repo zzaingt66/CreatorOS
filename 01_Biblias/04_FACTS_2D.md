@@ -2,7 +2,7 @@
 
 > **Proyecto:** `02_Proyectos/04_Facts_2D/` (`es/` y `en/`)
 > **Plataformas:** TikTok / YouTube Shorts (`50 – 65 s`) + YouTube Largo Compilado (`9 – 12 min`, 16:9)
-> **Separación estricta:** Canal **completamente independiente** de `01_Mystery_Stories`. Estilo visual 2D editorial en Remotion (**SIN stickman**, la guía visual se definirá por separado en la fase de diseño).
+> **Separación estricta:** Canal **completamente independiente** de `01_Rule_Stories`. Estilo visual 2D editorial en Remotion (**SIN stickman**, la guía visual se definirá por separado en la fase de diseño).
 > **Skills:** `ideas-virales` (`30 → 7` con búsqueda obligatoria en archivos/web) → `guion-curiosidades-2d` (verificación + Short + Compilado YT)
 > **Prerrequisito:** Cumple `01_Biblias/00_CORE_HOOKS.md` y su **Lista Negra de Temas Quemados por IA**.
 

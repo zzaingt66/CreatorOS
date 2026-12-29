@@ -18,7 +18,7 @@ Evalúa cada candidata con rigor implacable (`APROBADO` o `RECHAZADO`):
 | **P6** | **Prueba del competidor y duplicado estructural** | ¿Comparte **mecanismo + costo + giro** con `LLM_CLICHE_BLACKLIST`, `used_topics.json` o con otro finalista del mismo Top 7? | Mismo motor de giro (ej. dos historias de "suplente/clon" o dos de "figura oculta") o parecido temático/estructural a un tema usado → **RECHAZADO**. |
 
 ### Reglas Adicionales de Descalificación Inmediata
-* **Para `01_Mystery_Stories`:** Cualquier rastro de gameplay Roblox (*Brookhaven, Blox Fruits, obby, Robux*), jerga gamer (*servidor, mapa, avatar, spawn, emote, chat, cuenta*), tono infantil (<13, riesgo COPPA) o gore explícito → **RECHAZADO**.
+* **Para `01_Rule_Stories`:** Cualquier rastro de gameplay Roblox (*Brookhaven, Blox Fruits, obby, Robux*), jerga gamer (*servidor, mapa, avatar, spawn, emote, chat, cuenta*), tono infantil (<13, riesgo COPPA) o gore explícito → **RECHAZADO**.
 * **Para `04_Facts_2D` y `02_Sports_Feed` (hechos reales):** Falta de fuente real verificada vía `search_web` → **RECHAZADO**.
 * **Para todos los proyectos:** Uso de muletillas de *Zero AI Tells* o *Engagement Bait* explícito → **REESCRIBIR O RECHAZAR**.
 
@@ -30,5 +30,5 @@ Evalúa cada candidata con rigor implacable (`APROBADO` o `RECHAZADO`):
 
 | Fecha | ID / Título | Proyecto | Mecanismo + Límite | Tipo de Gancho (`Consecuencia / Regla / Verdad`) | Retención 3 s (%) | Retención Final (%) | Compartidos / 1K | Aprendizaje / Veredicto |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| *(Pendiente)* | `EP01_La_Vitrina_de_Caras` | `01_Mystery_Stories` | Alquiler de rostros · vencimiento con pago rechazado a las 8:00 AM | Regla | — | — | — | Primer episodio en producción; completar tras publicación. |
-| *(Pendiente)* | `EP02_La_Regla_de_la_Mirilla` | `01_Mystery_Stories` | Mirilla en cabina de peaje · cobro al bajar la guardia y doble con lentes | Regla | — | — | — | Segundo episodio en producción; completar tras publicación. |
+| *(Pendiente)* | `EP01_La_Vitrina_de_Caras` | `01_Rule_Stories` | Alquiler de rostros · vencimiento con pago rechazado a las 8:00 AM | Regla | — | — | — | Primer episodio en producción; completar tras publicación. |
+| *(Pendiente)* | `EP02_La_Regla_de_la_Mirilla` | `01_Rule_Stories` | Mirilla en cabina de peaje · cobro al bajar la guardia y doble con lentes | Regla | — | — | — | Segundo episodio en producción; completar tras publicación. |

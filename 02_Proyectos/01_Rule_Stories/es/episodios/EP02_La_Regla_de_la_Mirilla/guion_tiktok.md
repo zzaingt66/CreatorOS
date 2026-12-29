@@ -1,10 +1,10 @@
-# EP02 — La Regla de la Mirilla (`01_Mystery_Stories` · ES · TikTok)
+# EP02 — La Regla de la Mirilla (`01_Rule_Stories` · ES · TikTok)
 
 > **Formato:** TikTok Autocontenido (`58–64 s`)  
 > **Audiencia:** 13+ (Suspenso psicológico / Regla bizarra · Cero COPPA · Cero gore)  
 > **Extensión hablada:** 160 palabras  
 > **Giro:** Ironía poética de causa-efecto (`«Ni ojos ni lentes»`)  
-> **Archivos relacionados:** [tts_es.txt](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Mystery_Stories/es/episodios/EP02_La_Regla_de_la_Mirilla/tts_es.txt) · [storyboard.json](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Mystery_Stories/es/episodios/EP02_La_Regla_de_la_Mirilla/storyboard.json)
+> **Archivos relacionados:** [tts_es.txt](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Rule_Stories/es/episodios/EP02_La_Regla_de_la_Mirilla/tts_es.txt) · [storyboard.json](file:///c:/Users/Administrador/OneDrive/CreatorOS/02_Proyectos/01_Rule_Stories/es/episodios/EP02_La_Regla_de_la_Mirilla/storyboard.json)
 
 ---
 

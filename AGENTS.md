@@ -58,9 +58,13 @@ Antes de idear o guionar para cualquier proyecto, lee **`01_Biblias/00_CORE_HOOK
 
 > **Nota:** Para ideación y guion viral usa **exclusivamente** las 4 skills propias del estudio (`ideas-virales`, `guion-roblox-historias`, `posts-facebook-ig`, `guion-curiosidades-2d`). NO usar `content-strategy` ni `ad-creative` para guiones orgánicos.
 
-* **Remotion (código 2D/2.5D):** `C:\Users\Administrador\.gemini\config\skills\remotion-best-practices\SKILL.md` (y sub-skills `remotion-create`, `remotion-markup`, `remotion-captions`, `remotion-render`).
+* **Director maestro de vídeo (solo código / por fases):** `.agents/skills/motion-studio-director/SKILL.md` (con doble ronda de *look-dev*, enrutamiento de motor, sincronía de audio y QA post-render).
+* **Blender 3D por código (`01_Rule_Stories` / Roblox blocky hero):** `~/.agents/skills/blender-modeling`, `blender-materials`, `blender-lighting`, `blender-animation`, `blender-rendering` (`bpy` + EEVEE Next / Cycles → compositing final en Remotion / FFmpeg).
+* **Remotion / HyperFrames (2D, 2.5D y compositing final):** `C:\Users\Administrador\.gemini\config\skills\remotion-best-practices\SKILL.md` (y sub-skills `remotion-create`, `remotion-markup`, `remotion-captions`, `remotion-render`) + `hyperframes*`.
+* **Motion graphics, cámara y shaders:** `cinematic-camera`, `apple-launch-film`, `reference-to-motion`, `shader-glsl` (`~/.agents/skills/`).
 * **Dirección de planos y cámara:** `C:\Users\Administrador\.gemini\config\skills\shot-director\SKILL.md`, `still-to-film\SKILL.md`.
-* **Análisis de referencias (video local o URL):** `C:\Users\Administrador\.gemini\config\skills\watch\SKILL.md`, `rea-video\SKILL.md`, `reverse-any-video\SKILL.md`.
-* **Animación y 3D:** `C:\Users\Administrador\.gemini\config\skills\animate\SKILL.md`, `choreograph\SKILL.md`, y `C:\Users\Administrador\.agents\skills\threejs-*\SKILL.md`.
+* **Análisis de referencias (video local o URL):** `C:\Users\Administrador\.gemini\config\skills\watch\SKILL.md`, `rea-video\SKILL.md`, `reverse-any-video\SKILL.md` → fichas en `01_Recursos_y_Herramientas/Referencias/INDEX.md`.
+* **Animación y 3D web (preview / ligero):** `C:\Users\Administrador\.gemini\config\skills\animate\SKILL.md`, `choreograph\SKILL.md`, y `C:\Users\Administrador\.agents\skills\threejs-*\SKILL.md`.
 * **QA Visual y verificación:** `C:\Users\Administrador\.gemini\config\skills\webapp-testing\SKILL.md`.
 * **Referencia histórica previa (Stickman 2D/3D):** `01_Recursos_y_Herramientas\Style_Bibles\style_bible-Stickman2d_3d.md`.
+

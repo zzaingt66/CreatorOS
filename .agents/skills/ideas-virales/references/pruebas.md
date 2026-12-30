@@ -1,26 +1,24 @@
-# Pruebas Binarias (`APROBADO / RECHAZADO`) y Bitácora de Rendimiento
+# Criterios de Selección Ambiciosa y Bitácora de Rendimiento
 
-> **Por qué NO usamos puntajes del 1 al 40:** Cuando un modelo se califica a sí mismo, infla casi todas sus candidatas a `38/40`. Las **6 pruebas binarias** son falsables: si una candidata falla **una sola prueba**, se descarta o se reescribe el mecanismo antes de entrar al Top 7.
+> **Enfoque creativo (`v2`):** En vez de matar ideas grandes con pruebas binarias rígidas, seleccionamos el **Top 7** priorizando **factor WOW, originalidad real, ambición visual en Blender/3D y escalada narrativa** (incluyendo noche, terror/suspenso psicológico, conspiraciones con pista sembrada y giros sci-fi/sobrenaturales).
 
 ---
 
-## 1. Las 6 Pruebas Binarias (Filtro Obligatorio)
+## 1. Los 4 Pilares de Selección del Top 7
 
-Evalúa cada candidata con rigor implacable (`APROBADO` o `RECHAZADO`):
+Usa estos 4 criterios para elegir las 7 mejores candidatas de las 30 exploradas:
 
-| # | Prueba | Pregunta de Corte | Motivo de `RECHAZADO` automático |
+| # | Pilar | Pregunta Guía | Qué Premiamos |
 | :--- | :--- | :--- | :--- |
-| **P1** | **Intercambio de lugar** | Si mueves la historia a cualquier otro sitio genérico, ¿la trama sigue funcionando igual? | Si cambiar el escenario no rompe nada, el lugar es decorado vacío → **RECHAZADO**. |
-| **P2** | **Hueco de escape** | ¿Un espectador despierto diría *"¿y por qué no simplemente hizo X?"*? | Si el `Límite` no cierra la salida obvia del protagonista → **RECHAZADO** (reescribir límite o eliminar). |
-| **P3** | **Prueba del mudo (`0–3 s`)** | Si alguien ve los primeros 3 segundos **sin audio** en móvil, ¿entiende visualmente que algo raro o tenso ocurre? | Si el segundo 0 depende solo de voz en off explicando lore sin acción física legible en 3D *blocky* / gráfico → **RECHAZADO**. |
-| **P4** | **Tres escenas distintas** | ¿El mecanismo genera 3 escaladas visualmente diferentes? | Si las escenas repiten el mismo chiste o regla con distinta ropa → **RECHAZADO**. |
-| **P5** | **Pista sembrada del giro** | ¿El giro resignifica un detalle concreto visible **antes del segundo 35**? | Si el giro saca un monstruo, silueta o entidad aleatoria de la nada → **RECHAZADO**. |
-| **P6** | **Prueba del competidor y duplicado estructural** | ¿Comparte **mecanismo + costo + giro** con `LLM_CLICHE_BLACKLIST`, `used_topics.json` o con otro finalista del mismo Top 7? | Mismo motor de giro (ej. dos historias de "suplente/clon" o dos de "figura oculta") o parecido temático/estructural a un tema usado → **RECHAZADO**. |
+| **1** | **Factor WOW (`0–3 s`)** | ¿Detiene el scroll incluso ante alguien que ya vio 100 historias de reglas? | Premisas atrevidas, raras, épicas o inquietantes que disparan imaginación inmediata. |
+| **2** | **Originalidad y variedad** | ¿Se siente fresca frente a `LLM_CLICHE_BLACKLIST`, `used_topics.json` y el resto del Top 7? | Mecanismos y giros distintos entre sí; mezcla libre de originales puras y chispas externas llevadas al extremo. |
+| **3** | **Ambición visual (Blender / 3D / 2D)** | ¿Regala planos cinematográficos memorables? | Contraste de luz (día, atardecer, neón o **noche**), escala, atmósfera, siluetas potentes y acción legible incluso sin audio. |
+| **4** | **Escalada y remate** | ¿Construye un conflicto grande con cierre satisfactorio? | Comedia bizarra, suspenso nocturno, conspiración/thriller, bucle temporal, dimensión o entidad original — con **pista sembrada** cuando haya giro. |
 
-### Reglas Adicionales de Descalificación Inmediata
-* **Para `01_Rule_Stories`:** Cualquier rastro de gameplay Roblox (*Brookhaven, Blox Fruits, obby, Robux*), jerga gamer (*servidor, mapa, avatar, spawn, emote, chat, cuenta*), tono infantil (<13, riesgo COPPA) o gore explícito → **RECHAZADO**.
-* **Para `04_Facts_2D` y `02_Sports_Feed` (hechos reales):** Falta de fuente real verificada vía `search_web` → **RECHAZADO**.
-* **Para todos los proyectos:** Uso de muletillas de *Zero AI Tells* o *Engagement Bait* explícito → **REESCRIBIR O RECHAZAR**.
+### Únicos Descartes Automáticos (Guardarraíles Mínimos)
+* **Para `01_Rule_Stories`:** Gore explícito, gameplay de Roblox (*Brookhaven, Blox Fruits, obby, Robux*), jerga gamer (*servidor, mapa, avatar, spawn, emote, chat, cuenta*), o tono infantil (<13, riesgo COPPA).
+* **Para `04_Facts_2D` y `02_Sports_Feed` (hechos reales):** Falta de fuente real verificada vía `search_web`.
+* **Para todos los proyectos:** Muletillas de *Zero AI Tells* o *Engagement Bait* explícito.
 
 ---
 

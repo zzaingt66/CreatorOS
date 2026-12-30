@@ -5,32 +5,32 @@
 
 ---
 
-## 1. Fórmula Ganadora del Canal (Lo que SÍ Funciona)
+## 1. Fórmula Ganadora del Canal (Amplitud Creativa + Marca Fija)
 
 1. **Regla abierta primero — SIN contar el problema en el gancho (`0–3 s`):**
    * **NO** spoilear el castigo ni resumir el problema en la primera frase (*NO* «Si haces X, te pasa el castigo Y» como chiste de una línea).
    * **SÍ** abrir con una **regla de mundo abierta, rara o fascinante** (*«En este pueblo, todo lo que dibujas en papel cobra vida»*, *«En este pueblo puedes intercambiar de cuerpo cinco minutos»*, *«En este pueblo puedes alquilar la cara de otro por un día»*).
-   * **DESPUÉS desarrollar un problema completo**, mezclando la regla principal con una **segunda idea, condición o complicación real** (un apagón, un objeto robado, una regla secundaria de distancia, una traición, una huelga de objetos, un límite inesperado) que produzca escalada genuina y retentiva.
-   * **NO** forzar misterio artificial, conspiraciones de alcaldes, bóvedas robadas ni entidades en sombras.
+   * **DESPUÉS desarrollar un problema grande y ambicioso**, mezclando la regla principal con una **segunda idea, condición o complicación real** (un apagón, un objeto robado, un turno nocturno, una conspiración bien sembrada, un bucle temporal, una traición, una huelga de objetos o un fenómeno inexplicable).
 2. **Estructura exacta del Gancho (`0–3 s`):**
-   * Mantener siempre la firma limpia **«En este pueblo [regla / condición]»** (`≤ 13 palabras`, claridad primero).
+   * Mantener siempre la firma limpia **«En este pueblo [regla / condición]»** (`≤ 13 palabras`, claridad primero) como identidad de marca.
    * **PROHIBIDO** pegar un doble lugar al inicio (*NO* «En este pueblo, en la panadería…» ni «En este pueblo, en la bolera…»).
-   * El **sitio concreto** (escuela, cafetería, cabina de peaje, edificio, calle) entra **justo después del gancho** para aterrizar la historia.
-3. **Mezcla de fuentes y ponderación en ideación (`30 → Top 7`):**
-   * En las **30 candidatas** se incluyen tanto **ideas 100% originales (~20–22)** como **ideas inspiradas en hechos reales, libros, noticias o experimentos mentales llevados al extremo (~8–10)** (ej. síndrome de mano ajena, efecto placebo extremo, experimento del malvavisco, Cortázar, Borges, 32 de diciembre).
-   * Al cerrar el **Top 7**, se **ponderan más las ideas originales** (mínimo 4–5 originales puras; 2–3 de chispa externa solo si son extraordinarias).
-4. **Dos Sabores Aprobados (Mantener Variedad entre Ambos):**
-   * **Sabor A — Caos Creativo / Humor Bizarro / Efecto Dominó *(FAVORITO PRINCIPAL)*:** Situaciones cotidianas que escalan a lo absurdo por culpa de la regla, súper visuales en 3D *blocky* y con remate ingenioso, cómico o irónico.
-   * **Sabor B — Suspenso Psicológico / Trampa de Regla *(Secundario, sin cliché de monstruo)*:** Tensión limpia nacida 100% de la lógica o límite de la regla (ej. `La Vitrina de Caras`, `La Regla de la Mirilla`).
+   * El **sitio concreto** (escuela, cafetería, cabina de peaje, edificio, estación nocturna, calle) entra **justo después del gancho** para aterrizar la historia.
+3. **Sin cuotas fijas de fuentes (ganan las 7 más potentes):**
+   * Se pueden mezclar libremente **ideas 100% originales** e **ideas inspiradas en hechos reales, libros, noticias o experimentos mentales llevados al extremo** (ej. síndrome de mano ajena, efecto placebo extremo, experimento del malvavisco, Cortázar, Borges, 32 de diciembre).
+4. **Abanico Completo de Sabores Aprobados (Sin Techos Artificiales):**
+   * **Sabor A — Caos Creativo / Humor Bizarro / Efecto Dominó:** Situaciones cotidianas que escalan a lo absurdo, súper visuales en Blender/3D *blocky* y con remate ingenioso, cómico o irónico.
+   * **Sabor B — Noche / Suspenso Psicológico / Terror Inteligente:** Historias nocturnas, misterios oscuros y tensión atmosférica con reglas originales (sin clichés flojos).
+   * **Sabor C — Conspiraciones / Sociedades Secretas / Thrillers a Gran Escala:** Permitidos y bienvenidos **siempre que la pista esté sembrada desde el inicio** y no sea un giro sacado de la manga.
+   * **Sabor D — Sci-Fi / Sobrenatural Ambicioso:** Bucles temporales, dimensiones paralelas, paradojas físicas y entidades originales con alto potencial visual en Blender/3D.
 
 ---
 
-## 2. Lo que el Dueño Rechaza (PROHIBIDO Repetir)
+## 2. Guardarraíles Reales (Lo que SÍ sigue prohibido)
 
-* ❌ **Conspiraciones forzadas al final:** Que una regla divertida termine en *"el alcalde robaba dinero / el entrenador asaltaba un camión blindado / había un sótano secreto de reclutamiento"*.
-* ❌ **Clichés repetitivos de terror IA:** Sombras/siluetas acechando detrás de ti, ojos en la oscuridad, entidades tocando ventanas.
+* ❌ **Clichés IA quemados y repetitivos:** Sustos baratos sin idea propia, copias de `LLM_CLICHE_BLACKLIST` o historias recicladas de `used_topics.json`.
 * ❌ **Ganchos torpes con doble ubicación:** *"En este pueblo, en el súper..."*
 * ❌ **Jerga gamer o gameplay de Roblox:** Cero *"avatar, servidor, mapa, spawn, Robux"*.
+* ❌ **Gore explícito o tono infantil (<13 / COPPA).**
 
 ---
 
